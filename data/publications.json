@@ -1,5 +1,135 @@
 [
   {
+    "year": "2027",
+    "title": "Beyond Node Degree: Learning-Driven Tailness for Graph Collaborative Filtering",
+    "authors": [
+      "Akotet Yeshaw Tesema",
+      "Biniyam Aschalew Tolera",
+      "Cheonwoo Lee",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, true],
+    "venue": "KDD 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "Structural Domain Adaptation via Operator Alignment",
+    "authors": [
+      "Biniyam Aschalew Tolera",
+      "Akotet Yeshaw Tesema",
+      "Cheonwoo Lee",
+      "Dooho Lee",
+      "Aikta Arya",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, true, true, true],
+    "venue": "WSDM 2027, oral presentation",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "Beyond Homophily: Relation-wise Predictive Informativeness for Heterogeneous Graph Message Passing",
+    "authors": [
+      "Jinmo Lee",
+      "Doyun Choi",
+      "Minho Jeong",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, true],
+    "venue": "WSDM 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2026",
+    "title": "Streaming Virtual Metrology via Lightweight Adaptation under Temporal Distribution Shifts",
+    "authors": [
+      "Doyun Choi",
+      "Cheonwoo Lee",
+      "Younghyun Han",
+      "Kiwook Han",
+      "Jinkook Park",
+      "Sungyoon Ryu",
+      "Younghoon Sohn",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, false, false, false, false, false, true],
+    "venue": "BigData 2026",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2026",
+    "title": "Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation",
+    "authors": [
+      "Taewook Ham",
+      "Cheonwoo Lee",
+      "Myeong Kong",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, true],
+    "venue": "BigData 2026 (Short Paper)",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2026",
+    "title": "RouteRec: Behavior-Guided Sparse Routing for Sequential Recommendation",
+    "authors": [
+      "Junyeong Song",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true],
+    "venue": "CIKM 2026",
+    "links": {
+      "paper": "https://arxiv.org/pdf/2609.39007",
+      "code": "https://github.com/jy1559/RouteRec",
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
     "year": "2026",
     "title": "A Probabilistic Circuit Framework for Interpretable Graph PU Learning",
     "authors": [
