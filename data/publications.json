@@ -22,6 +22,117 @@
   },
   {
     "year": "2027",
+    "title": "Scalable Graph In-Context Learning with Stronger Predictive Performance",
+    "authors": [
+      "Dooho Lee",
+      "Jinmo Lee",
+      "Minho Jeong",
+      "Kijung Shin",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, false, true],
+    "venue": "ICLR 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "TaskBridge: Bridging Unsupervised Tabular Anomaly Detection and In-Context Learning via Virtual Tasks",
+    "authors": [
+      "Doyun Choi",
+      "Dooho Lee",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true],
+    "venue": "ICLR 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "Tabular In-Context Learning for Structural Generalization in Molecular Property Prediction",
+    "authors": [
+      "Jinmo Lee",
+      "Dooho Lee",
+      "Minho Jeong",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true, true],
+    "venue": "ICLR 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "FairShift: Controller-Only Fairness Adaptation of Pretrained Graph Diffusion Models",
+    "authors": [
+      "Jongbok Lee",
+      "Myeong Kong",
+      "Jaemin Yoo"
+    ],
+    "is_lab_member": [true, true, true],
+    "venue": "ICLR 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
+    "title": "Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science",
+    "authors": [
+      "Soo Yong Lee*",
+      "Jongha Lee*",
+      "Jaewan Chun",
+      "Hyunjin Hwang",
+      "Fanchen Bu",
+      "Dongyeong Hwang",
+      "Ziv Ben-Zion",
+      "Taekwan Kim",
+      "Denny Borsboom",
+      "Jaemin Yoo",
+      "Kijung Shin"
+    ],
+    "is_lab_member": [false, false, false, false, false, false, false, false, false, true, false],
+    "venue": "ICLR 2027",
+    "links": {
+      "paper": null,
+      "code": null,
+      "bib": null,
+      "slides": null,
+      "video": null,
+      "web": null,
+      "poster": null
+    }
+  },
+  {
+    "year": "2027",
     "title": "Structural Domain Adaptation via Operator Alignment",
     "authors": [
       "Biniyam Aschalew Tolera",
@@ -139,11 +250,11 @@
       "Tanya Braun",
       "Jaemin Yoo"
     ],
-    "is_lab_member": [false, true, true, false, true],
+    "is_lab_member": [true, true, true, false, true],
     "venue": "UAI 2026",
     "links": {
-      "paper": null,
-      "code": null,
+      "paper": "https://raw.githubusercontent.com/mlresearch/v337/main/assets/hamid26a/hamid26a.pdf",
+      "code": "https://github.com/hagad1/graphpu-cpu",
       "bib": null,
       "slides": null,
       "video": null,
@@ -161,7 +272,7 @@
     "is_lab_member": [true, true],
     "venue": "KDD 2026",
     "links": {
-      "paper": "http://arxiv.org/abs/2607.17272",
+      "paper": "https://arxiv.org/pdf/2607.17272",
       "code": "https://github.com/dooho00/node4all",
       "bib": null,
       "slides": null,
@@ -182,7 +293,7 @@
     "is_lab_member": [true, true, true, true],
     "venue": "ICML 2026",
     "links": {
-      "paper": "https://arxiv.org/abs/2605.31129",
+      "paper": "https://arxiv.org/pdf/2605.31129",
       "code": "https://github.com/cheonwoolee/SiGMA",
       "bib": null,
       "slides": null,
@@ -227,13 +338,13 @@
     "links": {
       "paper": "https://arxiv.org/pdf/2511.15141",
       "code": "https://github.com/kswoo97/ItemRAG",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/sigir/KimLKYS26.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
       "poster": null
     }
-  }, 
+  },
   {
     "year": "2026",
     "title": "PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering",
@@ -250,7 +361,7 @@
     "links": {
       "paper": "https://arxiv.org/pdf/2601.14720",
       "code": "https://github.com/cdy9777/PULSE",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/www/ChoiLTHPY26.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -273,7 +384,7 @@
     "links": {
       "paper": "https://arxiv.org/pdf/2512.15112",
       "code": "https://github.com/kswoo97/unsupervised-non-homophilic",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/aaai/KimLKHYS26.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -285,11 +396,11 @@
     "title": "Simple and Behavior-Driven Augmentation for Recommendation with Rich Collaborative Signals",
     "authors": ["Doyun Choi", "Cheonwoo Lee", "Jaemin Yoo"],
     "is_lab_member": [true, true, true],
-    "venue": "BigData 2025 (Short)",
+    "venue": "BigData 2025 (Short Paper)",
     "links": {
       "paper": "https://arxiv.org/pdf/2511.00436",
       "code": "https://github.com/cdy9777/SCAR",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/bigdataconf/ChoiLY25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -303,9 +414,9 @@
     "is_lab_member": [true, true, true, true],
     "venue": "NeurIPS 2025",
     "links": {
-      "paper": "https://arxiv.org/abs/2510.21462",
+      "paper": "https://arxiv.org/pdf/2510.21462",
       "code": "https://github.com/chaewoonbae/ZEN",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/nips/BaeCLY25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -317,11 +428,11 @@
     "title": "'Hello, World!': Making GNNs Talk with LLMs",
     "authors": ["Sunwoo Kim", "Soo Yong Lee", "Jaemin Yoo", "Kijung Shin"],
     "is_lab_member": [false, false, true, false],
-    "venue": "EMNLP 2025 Findings (Short)",
+    "venue": "EMNLP 2025 Findings (Short Paper)",
     "links": {
       "paper": "https://arxiv.org/pdf/2505.20742",
       "code": "https://github.com/kswoo97/GLN-Code",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/emnlp/KimLYS25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -335,9 +446,9 @@
     "is_lab_member": [true, false, false],
     "venue": "KDD 2025",
     "links": {
-      "paper": "https://arxiv.org/abs/2306.12033",
+      "paper": "https://arxiv.org/pdf/2306.12033",
       "code": "https://github.com/jaeminyoo/ST-SSAD",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/kdd/YooZA25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -359,7 +470,7 @@
     "links": {
       "paper": "https://arxiv.org/pdf/2505.20840",
       "code": "https://github.com/dooho00/agg-buffer",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/icml/LeeKHLY25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -384,7 +495,7 @@
   },
   {
     "year": "2025",
-    "title": "TSA on AutoPilot: Self-tuning Self-supervised Time Series Anomaly Detection",
+    "title": "End-To-End Self-Tuning Self-Supervised Time Series Anomaly Detection",
     "authors": [
       "Boje Deforce",
       "Meng-Chieh Lee",
@@ -398,7 +509,7 @@
     "links": {
       "paper": "https://arxiv.org/pdf/2404.02865",
       "code": "https://github.com/B-Deforce/TSA-on-autoPilot",
-      "bib": null,
+      "bib": "https://dblp.uni-trier.de/rec/conf/sdm/DeforceLBAYA25.html?view=bibtex",
       "slides": null,
       "video": null,
       "web": null,
@@ -508,10 +619,10 @@
       "Kijung Shin"
     ],
     "is_lab_member": [false, true, false, false, false, false],
-    "venue": "Transactions on Knowledge Discovery from Data",
+    "venue": "ACM Transactions on Knowledge Discovery from Data",
     "links": {
-      "paper": "https://dmlab.kaist.ac.kr/~kijungs/papers/midasTKDD2024.pdf",
-      "code": "https://github.com/jaeminyoo/SSL-AD",
+      "paper": "https://dl.acm.org/doi/pdf/10.1145/3653306",
+      "code": "https://github.com/young917/MiDaS",
       "bib": "https://dblp.org/rec/journals/tkdd/ChoeYLBKS24.html?view=bibtex",
       "slides": null,
       "video": null,
@@ -524,7 +635,7 @@
     "title": "Self-Supervision for Tackling Unsupervised Anomaly Detection: Pitfalls and Opportunities",
     "authors": ["Leman Akoglu", "Jaemin Yoo"],
     "is_lab_member": [false, true],
-    "venue": "BigData 2023 (Short)",
+    "venue": "BigData 2023 (Vision Paper)",
     "links": {
       "paper": "https://arxiv.org/pdf/2308.14380.pdf",
       "code": null,
@@ -574,7 +685,7 @@
   },
   {
     "year": "2023",
-    "title": "How Transitive Are Real-World Group Interactions? - Measurement and Reproduction",
+    "title": "How Transitive Are Real-World Group Interactions? — Measurement and Reproduction",
     "authors": [
       "Sunwoo Kim",
       "Fanchen Bu",
@@ -671,7 +782,7 @@
     "is_lab_member": [false, true, false, false, false],
     "venue": "BigData 2022",
     "links": {
-      "paper": "resources/papers/SounYCJK22.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/SounYCJK22.pdf",
       "code": null,
       "bib": "https://dblp.org/rec/conf/bigdataconf/SounYCJK22.html?view=bibtex",
       "slides": null,
@@ -820,7 +931,7 @@
     "is_lab_member": [true, false, false, false, false, false],
     "venue": "ICDM 2021",
     "links": {
-      "paper": "resources/papers/YooKYKJK21.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooKYKJK21.pdf",
       "code": null,
       "bib": "https://dblp.org/rec/conf/icdm/YooKYKJK21.html?view=bibtex",
       "slides": "resources/slides/YooKYKJK21.pdf",
@@ -836,7 +947,7 @@
     "is_lab_member": [true, false, false, false],
     "venue": "KDD 2021",
     "links": {
-      "paper": "resources/papers/YooSPK21.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooSPK21.pdf",
       "code": "https://datalab.snu.ac.kr/dtml",
       "bib": "https://dblp.org/rec/conf/kdd/YooSPK21.html?view=bibtex",
       "slides": "resources/slides/YooSPK21.pdf",
@@ -852,7 +963,7 @@
     "is_lab_member": [true, false],
     "venue": "PAKDD 2021",
     "links": {
-      "paper": "resources/papers/YooS21.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooS21.pdf",
       "code": "https://github.com/leesael/GSDT",
       "bib": "https://dblp.org/rec/conf/pakdd/YooS21.html?view=bibtex",
       "slides": "resources/slides/YooS21.pdf",
@@ -868,7 +979,7 @@
     "is_lab_member": [true, false],
     "venue": "SDM 2021",
     "links": {
-      "paper": "resources/papers/YooK21.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooK21.pdf",
       "code": null,
       "bib": "https://dblp.org/rec/conf/sdm/YooK21.html?view=bibtex",
       "slides": "resources/slides/YooK21.pdf",
@@ -890,7 +1001,7 @@
     "is_lab_member": [true, false, false, false, false],
     "venue": "WSDM 2020",
     "links": {
-      "paper": "resources/papers/YooKSCZ20.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooKSCZ20.pdf",
       "code": "https://datalab.snu.ac.kr/btw",
       "bib": "https://dblp.org/rec/conf/wsdm/YooKSCZ20.html?view=bibtex",
       "slides": null,
@@ -922,7 +1033,7 @@
     "is_lab_member": [true, false],
     "venue": "ICDM 2019",
     "links": {
-      "paper": "resources/papers/YooS19.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooS19.pdf",
       "code": "https://github.com/leesael/EDiT",
       "bib": "https://dblp.org/rec/conf/icdm/YooS19.html?view=bibtex",
       "slides": "resources/slides/YooS19.pdf",
@@ -954,7 +1065,7 @@
     "is_lab_member": [false, true, false],
     "venue": "WSDM 2018",
     "links": {
-      "paper": "resources/papers/JoYK18.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/JoYK18.pdf",
       "code": "https://datalab.snu.ac.kr/dlbp",
       "bib": "https://dblp.org/rec/conf/wsdm/JoYK18.html?view=bibtex",
       "slides": "resources/slides/JoYK18.pdf",
@@ -992,7 +1103,7 @@
     "is_lab_member": [true, false, false],
     "venue": "ICDM 2017",
     "links": {
-      "paper": "resources/papers/YooJK17.pdf",
+      "paper": "https://jaeminyoo.github.io/resources/papers/YooJK17.pdf",
       "code": "https://datalab.snu.ac.kr/sbp",
       "bib": "https://dblp.uni-trier.de/rec/conf/icdm/YooJK17.html?view=bibtex",
       "slides": "resources/slides/YooJK17.pdf",
